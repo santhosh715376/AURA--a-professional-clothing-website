@@ -41,3 +41,4 @@ Client runs on http://localhost:5173
 - **Cart**: Fully functional cart with quantity management.
 - **Checkout**: Simulated payment gateway integration.
 - **Tech**: React, Node.js, Express, MongoDB.
+# AURA--a-professional-clothing-website
